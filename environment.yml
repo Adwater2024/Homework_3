@@ -1,0 +1,38 @@
+name: gsl-classification
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - jupyter
+  - ipykernel
+  - nbformat
+  - ipywidgets
+  - widgetsnbextension
+  - iprogress
+
+  # Geospatial
+  - rasterio
+  - geopandas
+  - earthengine-api
+  - geemap
+
+  # Machine learning
+  - scikit-learn
+  - joblib
+  - scipy
+
+  # Data handling
+  - numpy
+  - pandas
+  - xarray
+
+  # Visualization
+  - matplotlib
+  - contextily
+  - imageio
+
+  # Authentication / networking
+  - ca-certificates
+  - certifi
+  - openssl
+  - earthaccess
